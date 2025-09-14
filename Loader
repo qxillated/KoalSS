@@ -1,0 +1,298 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local KIN = Instance.new("ScreenGui")
+local ImageLabel = Instance.new("ImageLabel")
+local white = Instance.new("ImageLabel")
+local Ring = Instance.new("ImageLabel")
+local Orb = Instance.new("ImageLabel")
+local hihihi = Instance.new("Frame")
+local TextLabel4 = Instance.new("TextLabel")
+local TextLabel3 = Instance.new("TextLabel")
+local TextLabel2 = Instance.new("TextLabel")
+local TextLabel1 = Instance.new("TextLabel")
+local closeopen = Instance.new("TextButton")
+
+--Properties:
+
+KIN.Name = "KIN"
+KIN.Parent = game.Workspace
+KIN.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+KIN.ResetOnSpawn = false
+
+ImageLabel.Parent = KIN
+ImageLabel.AnchorPoint = Vector2.new(0.5, 0.5)
+ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.BackgroundTransparency = 1.000
+ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Position = UDim2.new(-0.0348986201, 0, -0.0639221296, 0)
+ImageLabel.Size = UDim2.new(0, 88, 0, 88)
+ImageLabel.Image = "rbxassetid://106375586849282"
+
+white.Name = "white"
+white.Parent = ImageLabel
+white.AnchorPoint = Vector2.new(0.5, 0.5)
+white.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+white.BackgroundTransparency = 1.000
+white.BorderColor3 = Color3.fromRGB(0, 0, 0)
+white.BorderSizePixel = 0
+white.Position = UDim2.new(0.496785939, 0, 0.495681405, 0)
+white.Size = UDim2.new(0, 88, 0, 88)
+white.Visible = false
+white.Image = "rbxassetid://94553840871656"
+white.ImageTransparency = 1.000
+
+Ring.Name = "Ring"
+Ring.Parent = ImageLabel
+Ring.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Ring.BackgroundTransparency = 1.000
+Ring.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Ring.BorderSizePixel = 0
+Ring.Position = UDim2.new(-0.0828420445, 0, -0.0977113917, 0)
+Ring.Size = UDim2.new(0, 104, 0, 104)
+Ring.Image = "rbxassetid://81944732565978"
+
+Orb.Name = "Orb"
+Orb.Parent = ImageLabel
+Orb.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Orb.BackgroundTransparency = 1.000
+Orb.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Orb.BorderSizePixel = 0
+Orb.Position = UDim2.new(0.38500005, 0, 0.375261128, 0)
+Orb.Size = UDim2.new(0, 21, 0, 21)
+Orb.Image = "rbxassetid://133608826876532"
+
+hihihi.Name = "hihihi"
+hihihi.Parent = ImageLabel
+hihihi.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+hihihi.BackgroundTransparency = 1.000
+hihihi.BorderColor3 = Color3.fromRGB(0, 0, 0)
+hihihi.Position = UDim2.new(1.38750041, 0, -0.0520888232, 0)
+hihihi.Size = UDim2.new(0, 242, 0, 97)
+
+TextLabel4.Name = "TextLabel4"
+TextLabel4.Parent = hihihi
+TextLabel4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel4.BackgroundTransparency = 1.000
+TextLabel4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel4.BorderSizePixel = 0
+TextLabel4.Position = UDim2.new(0.00237633567, 0, 0.791389048, 0)
+TextLabel4.Size = UDim2.new(0, 242, 0, 20)
+TextLabel4.Font = Enum.Font.SourceSansSemibold
+TextLabel4.Text = "Thank you for using Koal SS!"
+TextLabel4.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel4.TextSize = 17.000
+TextLabel4.TextTransparency = 1.000
+TextLabel4.TextWrapped = true
+TextLabel4.TextYAlignment = Enum.TextYAlignment.Top
+
+TextLabel3.Name = "TextLabel3"
+TextLabel3.Parent = hihihi
+TextLabel3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel3.BackgroundTransparency = 1.000
+TextLabel3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel3.BorderSizePixel = 0
+TextLabel3.Position = UDim2.new(0.00237633567, 0, 0.409161747, 0)
+TextLabel3.Size = UDim2.new(0, 242, 0, 37)
+TextLabel3.Font = Enum.Font.SourceSansSemibold
+TextLabel3.Text = "Koal SS is a Roblox Serverside used to exploit ingame!"
+TextLabel3.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel3.TextSize = 17.000
+TextLabel3.TextTransparency = 1.000
+TextLabel3.TextWrapped = true
+TextLabel3.TextYAlignment = Enum.TextYAlignment.Top
+
+TextLabel2.Name = "TextLabel2"
+TextLabel2.Parent = hihihi
+TextLabel2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel2.BackgroundTransparency = 1.000
+TextLabel2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel2.BorderSizePixel = 0
+TextLabel2.Position = UDim2.new(0.00237633567, 0, 0.235635027, 0)
+TextLabel2.Size = UDim2.new(0, 242, 0, 16)
+TextLabel2.Font = Enum.Font.SourceSansSemibold
+TextLabel2.Text = "Made by: Settingism."
+TextLabel2.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel2.TextSize = 16.000
+TextLabel2.TextTransparency = 1.000
+TextLabel2.TextWrapped = true
+TextLabel2.TextYAlignment = Enum.TextYAlignment.Top
+
+TextLabel1.Name = "TextLabel1"
+TextLabel1.Parent = hihihi
+TextLabel1.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel1.BackgroundTransparency = 1.000
+TextLabel1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel1.BorderSizePixel = 0
+TextLabel1.Position = UDim2.new(-0.00175589568, 0, -0.00500052329, 0)
+TextLabel1.Size = UDim2.new(0, 242, 0, 97)
+TextLabel1.Font = Enum.Font.SourceSansSemibold
+TextLabel1.Text = "Koal SS"
+TextLabel1.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel1.TextSize = 25.000
+TextLabel1.TextTransparency = 1.000
+TextLabel1.TextYAlignment = Enum.TextYAlignment.Top
+
+closeopen.Name = "close/open"
+closeopen.Parent = ImageLabel
+closeopen.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+closeopen.BackgroundTransparency = 1.000
+closeopen.BorderColor3 = Color3.fromRGB(0, 0, 0)
+closeopen.BorderSizePixel = 0
+closeopen.Position = UDim2.new(-0.0828427374, 0, -0.0977113917, 0)
+closeopen.Size = UDim2.new(0, 104, 0, 103)
+closeopen.Font = Enum.Font.SourceSans
+closeopen.Text = ""
+closeopen.TextColor3 = Color3.fromRGB(0, 0, 0)
+closeopen.TextSize = 14.000
+closeopen.TextTransparency = 1.000
+
+-- Scripts:
+
+local function HHMF_fake_script() -- KIN.LocalScript 
+	local script = Instance.new('LocalScript', KIN)
+
+	local logo = script.Parent.ImageLabel
+	
+	local midpos = UDim2.new(0.499, 0, 0.5, 0)
+	local bottomleftpos = UDim2.new(0.045, 0, 0.91, 0)
+	
+	local debounce = false
+	
+	wait(1)
+	if not debounce then
+		debounce = true
+	
+		logo:TweenPosition(midpos, Enum.EasingDirection.Out, Enum.EasingStyle.Quad, 0.5, true)
+		wait(1.5)
+	
+		logo:TweenPosition(bottomleftpos, Enum.EasingDirection.Out, Enum.EasingStyle.Quad, 0.5, true)
+	
+		debounce = false
+	end
+end
+coroutine.wrap(HHMF_fake_script)()
+local function CSOLUYW_fake_script() -- KIN.LocalScript 
+	local script = Instance.new('LocalScript', KIN)
+
+	local TweenService = game:GetService("TweenService")
+	
+	local screenGui = script.Parent
+	local imageLabel = screenGui:WaitForChild("ImageLabel")
+	local frame = imageLabel:WaitForChild("hihihi")
+	local button = imageLabel:WaitForChild("close/open")
+	
+	local textLabels = {}
+	for _, child in ipairs(frame:GetChildren()) do
+		if child:IsA("TextLabel") then
+			table.insert(textLabels, child)
+		end
+	end
+	
+	frame.BackgroundTransparency = 1
+	for _, lbl in ipairs(textLabels) do
+		lbl.TextTransparency = 1
+	end
+	
+	task.delay(3, function()
+		local tweenInfo = TweenInfo.new(1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	
+		TweenService:Create(frame, tweenInfo, { BackgroundTransparency = 0 }):Play()
+	
+		for _, lbl in ipairs(textLabels) do
+			TweenService:Create(lbl, tweenInfo, { TextTransparency = 0 }):Play()
+		end
+	end)
+	
+	button.MouseButton1Click:Connect(function()
+		if frame.Visible then
+			frame.Visible = false
+		else
+			frame.Visible = true
+			frame.BackgroundTransparency = 0
+			for _, lbl in ipairs(textLabels) do
+				lbl.TextTransparency = 0
+			end
+		end
+	end)
+end
+coroutine.wrap(CSOLUYW_fake_script)()
+local function CZKEWOL_fake_script() -- KIN.LocalScript 
+	local script = Instance.new('LocalScript', KIN)
+
+	local RunService = game:GetService("RunService")
+	local TweenService = game:GetService("TweenService")
+	
+	local logo = script.Parent:WaitForChild("ImageLabel")
+	local ring = logo:WaitForChild("Ring")
+	local orb = logo:WaitForChild("Orb")
+	local white = logo:WaitForChild("white")
+	
+	local normalRingSpeed = 75
+	local normalOrbitSpeed = 110
+	local fastRingSpeed = 180
+	local fastOrbitSpeed = 240
+	local orbitRadius = ring.AbsoluteSize.X / 2
+	
+	local flashDuration = 3
+	local eventInterval = 10
+	local singleFlashDuration = 0.5
+	
+	local ringRotationSpeed = normalRingSpeed
+	local orbitSpeed = normalOrbitSpeed
+	local angle = 0
+	
+	local function getRingCenterRelative()
+		local parentSize = logo.AbsoluteSize
+		local ringPos = ring.Position
+		local ringSize = ring.AbsoluteSize
+		local centerX = ringPos.X.Scale * parentSize.X + ringPos.X.Offset + ringSize.X / 2
+		local centerY = ringPos.Y.Scale * parentSize.Y + ringPos.Y.Offset + ringSize.Y / 2
+		return Vector2.new(centerX, centerY)
+	end
+	
+	RunService.Heartbeat:Connect(function(dt)
+		ring.Rotation = ring.Rotation + ringRotationSpeed * dt
+		angle = angle + math.rad(orbitSpeed) * dt
+	
+		local center = getRingCenterRelative()
+		local orbX = center.X + orbitRadius * math.cos(angle) - orb.AbsoluteSize.X / 2
+		local orbY = center.Y + orbitRadius * math.sin(angle) - orb.AbsoluteSize.Y / 2
+		orb.Position = UDim2.new(0, orbX, 0, orbY)
+	end)
+	
+	local function slowFlash(img, duration)
+		img.Visible = true
+		img.ImageTransparency = 1
+		local fadeIn = TweenService:Create(img, TweenInfo.new(duration, Enum.EasingStyle.Linear), {ImageTransparency = 0})
+		fadeIn:Play()
+		fadeIn.Completed:Wait()
+		local fadeOut = TweenService:Create(img, TweenInfo.new(duration, Enum.EasingStyle.Linear), {ImageTransparency = 1})
+		fadeOut:Play()
+		fadeOut.Completed:Wait()
+		img.Visible = false
+	end
+	
+	spawn(function()
+		while true do
+			wait(eventInterval)
+	
+			ringRotationSpeed = fastRingSpeed
+			orbitSpeed = fastOrbitSpeed
+	
+			local endTime = tick() + flashDuration
+			while tick() < endTime do
+				slowFlash(white, singleFlashDuration)
+			end
+	
+			ringRotationSpeed = normalRingSpeed
+			orbitSpeed = normalOrbitSpeed
+			white.Visible = false
+		end
+	end)
+	
+end
+coroutine.wrap(CZKEWOL_fake_script)()
